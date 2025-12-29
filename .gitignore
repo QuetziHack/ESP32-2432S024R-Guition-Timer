@@ -1,0 +1,7 @@
+# Archivos temporales de Arduino
+build/
+bin/
+layout.-*.json
+*.local.txt
+*.elf
+*.hex
